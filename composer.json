@@ -1,0 +1,34 @@
+{
+    "name": "iscos/voodoo-tools",
+    "description": "Voodoo Tools — ferramentas de reuso para quem programa PHP sem framework: Image (crop com posicionamento, WebP, marca d'agua), Validator e Auth (login + esqueci minha senha). Zero dependencias (so ext-gd).",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["tools", "image", "crop", "webp", "watermark", "validation", "auth", "login", "php"],
+    "authors": [
+        {"name": "Hermes Agent (Nous Research)", "role": "creator and maintainer"},
+        {"name": "Ildefonso Costa", "email": "iscosta77@hotmail.com", "role": "publisher"}
+    ],
+    "require": {
+        "php": "^8.2",
+        "ext-gd": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Iscos\\VoodooTools\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Iscos\\VoodooTools\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit --testdox"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
